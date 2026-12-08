@@ -1,0 +1,101 @@
+body {
+  background-color: #edefee;
+  font-family: sans-serif;
+  margin-top: 3rem;
+  margin-bottom: 3rem;
+  margin-left: 5%;
+  margin-right: 5%;
+}
+
+h1 {
+  font-size: 3rem;
+}
+
+h2 {
+  font-size: 2rem;
+}
+
+header > img {
+  display: block;
+  margin-left: auto;
+  margin-right: auto;
+  width: 550px;
+  height: 150px;
+}
+
+nav ul {
+  list-style: none;
+  text-align: center;
+  background-color: #232927;
+  padding: 1rem;
+  border-radius: 1rem;
+}
+nav li {
+  display: inline-block;
+  margin-right: 1rem;
+}
+nav a {
+  font-size: 1.5rem;
+  font-weight: bold;
+  color: white;
+  text-decoration: none;
+}
+
+section {
+  display: flex;
+  margin-top: 3rem;
+  margin-bottom: 3rem;
+  gap: 1.5rem;
+}
+article {
+  flex: 1;
+}
+footer {
+  display: flex;
+  margin-top: 3rem;
+}
+footer > div {
+  flex: 1;
+}
+div > img {
+  display: block;
+  width: 120px;
+  height: 100px;
+}
+.promotion {
+  background-image: url("pasta.jpg");
+  background-size: cover;
+  background-position: center;
+  border-radius: 1rem;
+  padding-top: 1rem;
+  padding-left: 1rem;
+}
+.promotion > h1 {
+  color: #ffffffd9;
+  font-size: 3rem;
+  font-weight: bold;
+}
+.promotion > p {
+  color: #ffffffd9;
+  font-size: 1.5rem;
+  font-weight: bold;
+  text-align: left;
+  max-width: 50rem;
+}
+.card {
+  background-color: rgb(243, 232, 219);
+  border-radius: 1rem;
+  padding: 1.5rem;
+}
+.card > img {
+  object-fit: cover;
+  height: 300px;
+  width: 100%;
+}
+.card > p {
+  margin-bottom: 2.5rem;
+}
+.footer-right {
+  border-top: 3px solid #232927;
+  text-align: right;
+}
